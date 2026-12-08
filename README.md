@@ -1,6 +1,12 @@
 # The iid Berry–Esseen constant
 
-**Complete computer-assisted proof, exact certificates, and public replay tools (`full_pass: "ESTABLISHED"`).**
+## Current proof in Lean 4
+
+The simplified proof of the sharp i.i.d. Berry–Esseen inequality for every sample size $n \ge 1$ is formalized in Lean 4 in [rodziewiczk/berry-esseen-iid-proof](https://github.com/rodziewiczk/berry-esseen-iid-proof). See the [four final theorem statements](https://github.com/rodziewiczk/berry-esseen-iid-proof/blob/09da549eb3386047730dcc67c91f57e69582bdde/lean/SharpResult.lean), the [six-page mathematical outline](https://github.com/rodziewiczk/berry-esseen-iid-proof/blob/09da549eb3386047730dcc67c91f57e69582bdde/docs/proof-outline.pdf), and the [instructions for rebuilding the proof](https://github.com/rodziewiczk/berry-esseen-iid-proof#rebuild-on-linux-or-wsl2).
+
+## October 2026 certificate proof
+
+This repository contains the original manuscript, exact certificates, and C++ and Python tools for replaying the computer-assisted proof (`full_pass: "ESTABLISHED"`).
 
 [Full Manuscript (~160 pp. PDF)](manuscript/arxiv-v1/main.pdf) · [Hexagon/arXiv Source Package (.zip)](manuscript/arxiv-v1/source-arxiv-v1.zip) ·
 [Concise 13-Role Paper (PDF)](paper/main.pdf) · [TeX source](paper/main.tex) ·
@@ -12,7 +18,7 @@ For centered, variance-one iid real random variables with finite
 
 $$C_n = \sup_{P\in\mathcal P}\frac{\sqrt n\,\Delta_n(P)}{\rho(P)} \le C_{\mathrm E} \quad (n \ge 1), \qquad C_* = \sup_{n\ge1} C_n = C_{\mathrm E} = \frac{3+\sqrt{10}}{6\sqrt{2\pi}}.$$
 
-The full manuscript (`manuscript/arxiv-v1/main.pdf`) and concise overview (`paper/main.pdf`) supply the exact definitions, the independent lower approximation, the extremizer/contact and zero-bias conserved-identity reductions, the elementary support and curvature bounds, the conditional-count reduction, and the finite and unbounded-tail composition. Full analytical formalization in Lean remains future work.
+The full manuscript (`manuscript/arxiv-v1/main.pdf`) and concise overview (`paper/main.pdf`) supply the exact definitions, the independent lower approximation, the extremizer/contact and zero-bias conserved-identity reductions, the elementary support and curvature bounds, the conditional-count reduction, and the finite and unbounded-tail composition.
 
 ## Verification status (`full_pass: "ESTABLISHED"`)
 
@@ -140,6 +146,6 @@ monotonicity, finite attainment of the sharp global constant, or a sharp 42→43
 * `verification-results/`: complete verified execution receipts for all 13 roles (`full_pass: "ESTABLISHED"`).
 * `certificates/`: public candidate/release manifests; large blobs are release assets.
 * `source/original/`: unchanged selected mathematical source closure, with SHA manifest.
-* `formal/`: conditional Lean proof interfaces, not a claimed full formalization.
+* `formal/`: conditional Lean interfaces for the October 2026 certificate proof.
 
 Code is MIT licensed. The manuscript states the scope of AI assistance.
